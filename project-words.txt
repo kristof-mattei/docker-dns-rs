@@ -100,3 +100,4 @@ validname
 wildkey
 wildres
 zizmor
+zizmor's
