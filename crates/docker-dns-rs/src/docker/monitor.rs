@@ -3,11 +3,11 @@ use std::string::ToString as _;
 use std::sync::{Arc, LazyLock};
 
 use color_eyre::eyre::{self, Context as _};
+use either::Either;
 use hashbrown::HashMap;
 use hickory_server::proto::rr::{LowerName, Name};
 use hickory_server::zone_handler::Catalog;
 use ipnet::{IpNet, Ipv4Net, Ipv6Net};
-use itertools::Either;
 use regex::Regex;
 use tokio::sync::mpsc::Receiver;
 use tokio::sync::{Mutex, RwLock};
