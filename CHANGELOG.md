@@ -1,4 +1,20 @@
 <!-- header goes here -->
+## [5.1.9](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.8..v5.1.9) - 2026-12-16
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update rust crate tokio to v1.54.2 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2794](https://github.com/kristof-mattei/docker-dns-rs/pull/2794) ([`7ff9714`](https://github.com/kristof-mattei/docker-dns-rs/commit/7ff9714011ec4d67bfe79e94c12bf8a4da625a78))
+- *(deps)* Update rust crate itertools to v0.16.0 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2798](https://github.com/kristof-mattei/docker-dns-rs/pull/2798) ([`c9dde9e`](https://github.com/kristof-mattei/docker-dns-rs/commit/c9dde9e3aa98500f78f9f7771924c55b85896c12))
+- *(deps)* Update tokio-tracing monorepo by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2800](https://github.com/kristof-mattei/docker-dns-rs/pull/2800) ([`34cfb6c`](https://github.com/kristof-mattei/docker-dns-rs/commit/34cfb6c8ec215c5f63d0a1b70c355ccd222e7324))
+- Await holding invalid tracing types by [Kristof Mattei](https://github.com/kristof-mattei) in [#2805](https://github.com/kristof-mattei/docker-dns-rs/pull/2805) ([`9117bbc`](https://github.com/kristof-mattei/docker-dns-rs/commit/9117bbc5dd38f6a5fedb71d8cef033dd3aad7cc3))
+
+### 🚜 Refactor
+
+- Replace `itertools` with `either` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2803](https://github.com/kristof-mattei/docker-dns-rs/pull/2803) ([`b32e293`](https://github.com/kristof-mattei/docker-dns-rs/commit/b32e293dcce3fae71ebf7dc1f67ac1b086867979))
+
+### ⚙️ Miscellaneous Tasks
+
+- Replace "hold" with "contain" in the workflow comments by [Kristof Mattei](https://github.com/kristof-mattei) in [#2807](https://github.com/kristof-mattei/docker-dns-rs/pull/2807) ([`d255ec6`](https://github.com/kristof-mattei/docker-dns-rs/commit/d255ec67af6e62c325332945f8bf755da4f6a469))
 ## [5.1.8](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.7..v5.1.8) - 2026-12-10
 
 ### 🐛 Bug Fixes
