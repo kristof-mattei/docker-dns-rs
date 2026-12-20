@@ -36,7 +36,7 @@ hickory-net = "=0.26.4"
 hickory-server = "=0.26.4"
 humantime = "=2.4.0"
 ipnet = { version = "=2.12.3", features = ["serde"] }
-libc = "=0.2.191"
+libc = "=0.2.192"
 mimalloc3 = "=0.1.62"
 pretty_assertions = "=1.4.1"
 regex = "=1.13.2"
