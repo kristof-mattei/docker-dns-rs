@@ -1,4 +1,18 @@
 <!-- header goes here -->
+## [5.1.10](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.9..v5.1.10) - 2026-12-26
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update rust crate libc to v0.2.192 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2831](https://github.com/kristof-mattei/docker-dns-rs/pull/2831) ([`58765b8`](https://github.com/kristof-mattei/docker-dns-rs/commit/58765b8b0fc53da72a2e937acea8e069f7b37e6b))
+- *(deps)* Update rust crate tokio to v1.55.0 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2832](https://github.com/kristof-mattei/docker-dns-rs/pull/2832) ([`746c5d8`](https://github.com/kristof-mattei/docker-dns-rs/commit/746c5d8e9e93407f4dd90e32781866148cecb5ae))
+- *(deps)* Update rust crate async-trait to v0.1.95 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2849](https://github.com/kristof-mattei/docker-dns-rs/pull/2849) ([`64be190`](https://github.com/kristof-mattei/docker-dns-rs/commit/64be19017af374d530e27f143b4ffbd3f1cc1eef))
+
+### ⚙️ Miscellaneous Tasks
+
+- Let Renovate update the rustfmt nightly by [Kristof Mattei](https://github.com/kristof-mattei) in [#2822](https://github.com/kristof-mattei/docker-dns-rs/pull/2822) ([`e9ec860`](https://github.com/kristof-mattei/docker-dns-rs/commit/e9ec860c9b94accafd7f38da33dc0eda74d5eaf0))
+- Document the `matchStrings` constraint on `TOOLCHAIN` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2823](https://github.com/kristof-mattei/docker-dns-rs/pull/2823) ([`48a6a65`](https://github.com/kristof-mattei/docker-dns-rs/commit/48a6a655a936173069595cde54723c3d2538cbbf))
+- Check the dependency licenses with `cargo-deny` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2824](https://github.com/kristof-mattei/docker-dns-rs/pull/2824) ([`c64e821`](https://github.com/kristof-mattei/docker-dns-rs/commit/c64e821ebfb2c4df617a67070bb6ac6ba0425179))
+- Remove the `cargo-deny` license check by [Kristof Mattei](https://github.com/kristof-mattei) in [#2826](https://github.com/kristof-mattei/docker-dns-rs/pull/2826) ([`1d1c4b7`](https://github.com/kristof-mattei/docker-dns-rs/commit/1d1c4b74756612ed2ec4499837839cecc86d9306))
 ## [5.1.9](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.8..v5.1.9) - 2026-12-16
 
 ### 🐛 Bug Fixes
