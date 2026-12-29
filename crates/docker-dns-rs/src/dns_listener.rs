@@ -103,17 +103,15 @@ impl RequestHandler for DnsRequestHandler {
                     .collect();
 
                 let answers_fmt = std::fmt::from_fn(|f| {
-                    write!(f, "[")?;
+                    let mut list = f.debug_list();
 
-                    for (i, record) in answers.iter().enumerate() {
-                        if i > 0 {
-                            write!(f, ", ")?;
-                        }
-
-                        write!(f, "name: {:?}: data: {:?}", record.name, record.data)?;
+                    for record in &answers {
+                        list.entry_with(|f| {
+                            write!(f, "name: {:?}: data: {:?}", record.name, record.data)
+                        });
                     }
 
-                    write!(f, "]")
+                    list.finish()
                 });
 
                 event!(Level::DEBUG, %qname, %qtype, answers = %answers_fmt, "DNS lookup intercept match");
