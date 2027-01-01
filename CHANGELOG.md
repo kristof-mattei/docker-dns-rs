@@ -1,4 +1,29 @@
 <!-- header goes here -->
+## [5.1.10](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.9..v5.1.10) - 2027-01-01
+
+### 🐛 Bug Fixes
+
+- *(ci)* Retry the inspection of new remote tags by [Kristof Mattei](https://github.com/kristof-mattei) in [#2871](https://github.com/kristof-mattei/docker-dns-rs/pull/2871) ([`712f4d3`](https://github.com/kristof-mattei/docker-dns-rs/commit/712f4d3e46698527fcced092501af640b82979a1))
+- *(deps)* Update rust crate libc to v0.2.192 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2831](https://github.com/kristof-mattei/docker-dns-rs/pull/2831) ([`58765b8`](https://github.com/kristof-mattei/docker-dns-rs/commit/58765b8b0fc53da72a2e937acea8e069f7b37e6b))
+- *(deps)* Update rust crate tokio to v1.55.1 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2855](https://github.com/kristof-mattei/docker-dns-rs/pull/2855) ([`128d6c2`](https://github.com/kristof-mattei/docker-dns-rs/commit/128d6c253dd97679593493ce320e0eeb82351e20))
+- *(deps)* Update rust crate async-trait to v0.1.96 by [renovate\[bot\]](https://github.com/renovate[bot]) in [#2872](https://github.com/kristof-mattei/docker-dns-rs/pull/2872) ([`6f0eed5`](https://github.com/kristof-mattei/docker-dns-rs/commit/6f0eed5ba1ce833b09bbe4d283b5eed39c5dc350))
+
+### 🚜 Refactor
+
+- *(ci)* Replace the manual retry loops with `retry` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2871](https://github.com/kristof-mattei/docker-dns-rs/pull/2871) ([`a6bf9db`](https://github.com/kristof-mattei/docker-dns-rs/commit/a6bf9db9b647f33fcac344d8e2b3302dc91ac8ad))
+- Format the intercept answers with `DebugList::entry_with` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2859](https://github.com/kristof-mattei/docker-dns-rs/pull/2859) ([`f38349f`](https://github.com/kristof-mattei/docker-dns-rs/commit/f38349f34378ec3cfcc9493dd8aab8f9423b4c07))
+- Replace the Windows `receive` function with a `#[cfg]` branch in `select!` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2866](https://github.com/kristof-mattei/docker-dns-rs/pull/2866) ([`1c92436`](https://github.com/kristof-mattei/docker-dns-rs/commit/1c9243608b14e5cddfc6e248f8b7bb1c0e9ef9b0))
+
+### ⚙️ Miscellaneous Tasks
+
+- Let Renovate update the rustfmt nightly by [Kristof Mattei](https://github.com/kristof-mattei) in [#2822](https://github.com/kristof-mattei/docker-dns-rs/pull/2822) ([`e9ec860`](https://github.com/kristof-mattei/docker-dns-rs/commit/e9ec860c9b94accafd7f38da33dc0eda74d5eaf0))
+- Document the `matchStrings` constraint on `TOOLCHAIN` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2823](https://github.com/kristof-mattei/docker-dns-rs/pull/2823) ([`48a6a65`](https://github.com/kristof-mattei/docker-dns-rs/commit/48a6a655a936173069595cde54723c3d2538cbbf))
+- Check the dependency licenses with `cargo-deny` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2824](https://github.com/kristof-mattei/docker-dns-rs/pull/2824) ([`c64e821`](https://github.com/kristof-mattei/docker-dns-rs/commit/c64e821ebfb2c4df617a67070bb6ac6ba0425179))
+- Remove the `cargo-deny` license check by [Kristof Mattei](https://github.com/kristof-mattei) in [#2826](https://github.com/kristof-mattei/docker-dns-rs/pull/2826) ([`1d1c4b7`](https://github.com/kristof-mattei/docker-dns-rs/commit/1d1c4b74756612ed2ec4499837839cecc86d9306))
+- Set `trim-paths` for release builds by [Kristof Mattei](https://github.com/kristof-mattei) in [#2861](https://github.com/kristof-mattei/docker-dns-rs/pull/2861) ([`54c623d`](https://github.com/kristof-mattei/docker-dns-rs/commit/54c623d0c67d2e84c419c8bf35ca89985b93e640))
+- Format double quotes in toml by [Kristof Mattei](https://github.com/kristof-mattei) in [#2863](https://github.com/kristof-mattei/docker-dns-rs/pull/2863) ([`d018104`](https://github.com/kristof-mattei/docker-dns-rs/commit/d018104f2a48fd18cfcb218d1a3d6a2aba7f395c))
+- Move `trim-paths` to `.cargo/config.toml` by [Kristof Mattei](https://github.com/kristof-mattei) in [#2864](https://github.com/kristof-mattei/docker-dns-rs/pull/2864) ([`1a5c28d`](https://github.com/kristof-mattei/docker-dns-rs/commit/1a5c28d01b7fec2ab12ba3b8a9ceb85e53be3a9a))
+- Format double quotes in toml by [Kristof Mattei](https://github.com/kristof-mattei) in [#2864](https://github.com/kristof-mattei/docker-dns-rs/pull/2864) ([`355af0f`](https://github.com/kristof-mattei/docker-dns-rs/commit/355af0f7e095a8c668d1038f5174fa0a2228896f))
 ## [5.1.9](https://github.com/kristof-mattei/docker-dns-rs/compare/v5.1.8..v5.1.9) - 2026-12-16
 
 ### 🐛 Bug Fixes
